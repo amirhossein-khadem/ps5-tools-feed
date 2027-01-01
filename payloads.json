@@ -13,7 +13,7 @@
       "author": "MangoScango",
       "source": "https://github.com/MangoScango/ps5-account-tools/releases",
       "description": "Release metadata from the publisher.",
-      "icon_key": "ps5-account-tools"
+      "icon_key": "a4e0603f84c31d89f82eb3908606bf0fe162a8d345e9172bde1a606e935c1760"
     },
     {
       "id": "fc27-squad-updater",
@@ -27,7 +27,7 @@
       "author": "imanrep",
       "source": "https://github.com/imanrep/fc27squadupdater/releases",
       "description": "Release metadata from the publisher.",
-      "icon_key": "fc27-squad-updater"
+      "icon_key": "50fac6df85a3406c6109732b6c98c25133d689f549a58c1e9c11de6840b7c4fd"
     },
     {
       "id": "orbit-store-beta",
@@ -41,7 +41,7 @@
       "category": "Utilities & Tools",
       "author": "saawant12",
       "description": "Download manager with resumable transfers and phone controls.",
-      "icon_key": "orbit-store-beta",
+      "icon_key": "f835b7f65ddadf663079ab386bbbdc610d135606a67cac2a383d4880ade6a4a9",
       "receiveProtocol": 1
     },
     {
@@ -56,7 +56,7 @@
       "category": "Utilities & Tools",
       "author": "X-F1REBALL-X",
       "description": "Stream console audio to a compatible receiver.",
-      "icon_key": "hearbridge"
+      "icon_key": "957c2399399174822428f7c4ba43a689919852f51053165b7c94629ac52ac573"
     },
     {
       "id": "lpz-framegen",
@@ -70,7 +70,7 @@
       "category": "Utilities & Tools",
       "author": "Lilpez",
       "description": "Frame generation utility for supported titles.",
-      "icon_key": "lpz-framegen"
+      "icon_key": "9637698e97f1ed95ef3ca1a938883f531a810cf44e43c476fa4b82ffd0a5d83e"
     },
     {
       "id": "breeze",
@@ -84,7 +84,7 @@
       "category": "Utilities & Tools",
       "author": "MiladRTX",
       "description": "Fan curves and temperature history. Use only one fan controller at a time.",
-      "icon_key": "breeze"
+      "icon_key": "7127caa51cdfb55dc82cf28b0af5db2858e82d563a7a9203c69150b7c5c7cd9a"
     },
     {
       "id": "bluev",
@@ -98,7 +98,7 @@
       "category": "Utilities & Tools",
       "author": "0xZ3n0x",
       "description": "Bluetooth speaker and headphone audio.",
-      "icon_key": "bluev"
+      "icon_key": "064b75384abbd4e9e35e3c6e2935efd42ce0e192cb293728c06235208177ccf6"
     },
     {
       "id": "playbridge",
@@ -112,7 +112,7 @@
       "category": "Utilities & Tools",
       "author": "ramalhoboss",
       "description": "Stream video and audio to the Windows companion.",
-      "icon_key": "playbridge"
+      "icon_key": "158e33c8c20e5b349657338afe8936ca9cdcf57e46802e0963fd515c32215203"
     },
     {
       "id": "cooling-center",
@@ -126,7 +126,7 @@
       "category": "Utilities & Tools",
       "author": "strongt1me",
       "description": "Temperature monitoring and fan control. Use only one fan controller at a time.",
-      "icon_key": "cooling-center"
+      "icon_key": "0a55d184ffa26e4731928db9b198e8542bc1aece2a0475a27dc99b17ebe003d1"
     },
     {
       "id": "fgg-playpods",
@@ -140,7 +140,7 @@
       "category": "Utilities & Tools",
       "author": "FGGstore",
       "description": "Wireless headset audio over Bluetooth.",
-      "icon_key": "fgg-playpods"
+      "icon_key": "a1e957c75f39adff84667923fa9cf208d6437f09c9960e41aa1a20babaae4e27"
     },
     {
       "id": "hush",
@@ -154,9 +154,9 @@
       "author": "disco-trooper",
       "source": "https://github.com/disco-trooper/hush/releases",
       "description": "Disables continuous gameplay recording. Recent gameplay clips will be unavailable while active.",
-      "icon_key": "hush"
+      "icon_key": "ac3e0d44050ad551e4d7c14a6f6c511e1aefaa0263457461edc093a9f5c2a615"
     }
   ],
   "last_verified_at": "2027-01-01T18:58:44.884Z",
-  "icons_url": "icons.json?v=projects2"
+  "icons_url": "project-icons.json"
 }
