@@ -1,10 +1,6 @@
-# Payload Hub
+# Payload Repo
 
-[Open Payload Hub](https://amirhossein-khadem.github.io/ps5-tools-feed/) · [Owner workflow](https://github.com/amirhossein-khadem/ps5-tools-feed/actions/workflows/manage.yml)
-
-The catalog is public. Only the owner can approve management requests. The panel never asks for a GitHub password or access token. To apply a change, review and copy its request, open the owner workflow, select Run workflow on main, paste into request and confirm. Check the run result and refresh the panel. A blank request checks publisher releases. Restoring a snapshot restores catalog data only. The next scheduled check can advance older versions.
-
-[payloads.json](https://raw.githubusercontent.com/amirhossein-khadem/ps5-tools-feed/main/payloads.json) is the Custom Repository URL. Add it under **Repository → Manage sources** in PS5 Payload Manager. The catalog uses the documented object format with a repository name and a list of payloads. [Custom Repository specification](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md)
+Public link for PS5 Payload Manager: [payloads.json](https://raw.githubusercontent.com/amirhossein-khadem/ps5-tools-feed/main/payloads.json). Administration is restricted to the owner.
 
 ## Add a payload
 

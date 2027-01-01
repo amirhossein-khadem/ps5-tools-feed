@@ -1,6 +1,6 @@
 {
-  "name": "Payload Hub",
-  "short_name": "Payload Hub",
+  "name": "Payload Repo",
+  "short_name": "Payload Repo",
   "display": "standalone",
   "start_url": "./",
   "scope": "./",

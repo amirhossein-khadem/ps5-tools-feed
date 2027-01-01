@@ -95,7 +95,7 @@ async function manage(){
  }
  requireValue(results.some(x=>x.status==='fulfilled'),'No verified publishers');
  const output=q.op==='restore'?feed:catalog;
- output.name="Payload Hub";
+ output.name="Payload Repo";
  for(const p of output.payloads)requireValue(art.icons[p.icon_key],'Missing icon');
  for(const k of Object.keys(art.icons))if(!output.payloads.some(p=>p.icon_key===k))delete art.icons[k];
  await Promise.all([save(files[0],pub),save(files[1],output),save(files[2],art)]);
