@@ -18,15 +18,15 @@
       "id": "fc27-squad-updater",
       "name": "FC27 Squad Updater",
       "filename": "fc27-squad-updater.elf",
-      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.1.0/fc27-squad-updater.elf",
-      "checksum": "1869201ca29dd85f24c18db2c939ae25d988d722a131b0b0f338ded2af5360f0",
-      "version": "v1.1.0",
-      "last_update": "2026-12-13",
+      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/1.11/fc27-squad-updater.elf",
+      "checksum": "e89bd23b186650533bd1c50a47f19fc48a46b2b02c8b18e58302e2e523ad8bbb",
+      "version": "1.11",
+      "last_update": "2027-01-01",
       "category": "Utilities & Tools",
       "author": "imanrep",
       "source": "https://github.com/imanrep/fc27squadupdater/releases",
       "description": "Release metadata from the publisher."
     }
   ],
-  "last_verified_at": "2026-12-30T18:43:50.637Z"
+  "last_verified_at": "2027-01-01T09:49:18.846Z"
 }
