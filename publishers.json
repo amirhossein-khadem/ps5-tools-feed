@@ -145,5 +145,70 @@
     "assetNames": [
       "hush.elf"
     ]
+  },
+  {
+    "id": "tabshifter",
+    "name": "TabShifter",
+    "author": "xvvulcanvx",
+    "description": "TabShifter | xvvulcanvx",
+    "category": "Utilities & Tools",
+    "repository": "xvvulcanvx/PS5-TabShifter",
+    "assetNames": [
+      "TabShifter.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric"
+  },
+  {
+    "id": "playtime",
+    "name": "PlayTime",
+    "author": "ghost1372",
+    "description": "PlayTime | ghost1372",
+    "category": "Utilities & Tools",
+    "repository": "ghost1372/PlayTime",
+    "assetNames": [
+      "PlayTime-{tag}.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric"
+  },
+  {
+    "id": "unrar-ps5",
+    "name": "UnRAR PS5",
+    "author": "bizkut",
+    "description": "UnRAR PS5 | bizkut",
+    "category": "Utilities & Tools",
+    "repository": "bizkut/unrar-ps5",
+    "assetNames": [
+      "unrar_ps5.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric"
+  },
+  {
+    "id": "home-screen-manager",
+    "name": "HomeScreenManager",
+    "author": "lazyboy6791",
+    "description": "HomeScreenManager | lazyboy6791",
+    "category": "Utilities & Tools",
+    "repository": "lazyboy6791/PS5HomeScreenManager",
+    "assetNames": [
+      "HomeScreenManager.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric"
+  },
+  {
+    "id": "v0idfps",
+    "name": "v0idFPS",
+    "author": "v0idwalker-ai855",
+    "description": "v0idFPS | v0idwalker-ai855",
+    "category": "Utilities & Tools",
+    "repository": "v0idwalker-ai855/v0idFPS",
+    "assetNames": [
+      "v0idFPS_v{version}.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric"
   }
 ]
