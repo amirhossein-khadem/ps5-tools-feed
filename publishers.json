@@ -67,5 +67,70 @@
     "category": "Utilities & Tools",
     "author": "Lilpez",
     "description": "Frame generation utility for supported titles."
+  },
+  {
+    "id": "breeze",
+    "name": "Breeze",
+    "repository": "MiladRTX/Breeze",
+    "assetNames": [
+      "breeze.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "MiladRTX",
+    "description": "Fan curves and temperature history. Use only one fan controller at a time."
+  },
+  {
+    "id": "bluev",
+    "name": "BlueV",
+    "repository": "0xZ3n0x/BlueV",
+    "assetNames": [
+      "bluev.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "0xZ3n0x",
+    "description": "Bluetooth speaker and headphone audio."
+  },
+  {
+    "id": "playbridge",
+    "name": "PlayBridge",
+    "repository": "ramalhoboss/PlayBridge",
+    "assetNames": [
+      "PlayBridge.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "ramalhoboss",
+    "description": "Stream video and audio to the Windows companion."
+  },
+  {
+    "id": "cooling-center",
+    "name": "PS5 Cooling System Center",
+    "repository": "strongt1me/ps5-cooling-system-center-pro",
+    "assetNames": [
+      "PS5_Cooling_System_Center_{tag}.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "strongt1me",
+    "description": "Temperature monitoring and fan control. Use only one fan controller at a time."
+  },
+  {
+    "id": "fgg-playpods",
+    "name": "FGG PlayPods",
+    "repository": "FGGstore/FGG-PlayPods",
+    "assetNames": [
+      "fgg-playpods.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "FGGstore",
+    "description": "Wireless headset audio over Bluetooth."
   }
 ]
