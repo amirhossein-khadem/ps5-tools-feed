@@ -218,15 +218,29 @@
       "author": "v0idwalker-ai855",
       "description": "v0idFPS | v0idwalker-ai855",
       "category": "Utilities & Tools",
-      "filename": "v0idFPS_v1.0.0.elf",
-      "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/download/1.0.0/v0idFPS_v1.0.0.elf",
+      "filename": "v0idFPS_v1.0.1.elf",
+      "url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/download/1.0.1/v0idFPS_v1.0.1.elf",
       "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases",
-      "version": "1.0.0",
-      "checksum": "fb975d67781ff8ee0d819ee35f8e6de8e80da86c73b731db333945cf37b7493a",
-      "last_update": "2026-12-31",
+      "version": "1.0.1",
+      "checksum": "09904277afa2dea6a7cbc286d9d07e1c762194636e9d4c359e861683562a9c13",
+      "last_update": "2027-01-01",
       "icon_key": "b979e3c435a7e6bb99198e859faccccee46dcadac82f4807760e5294abb4c2b9"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "version": "v1.50",
+      "last_update": "2026-12-25",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "category": "Utilities & Tools",
+      "author": "ItsJokerZz",
+      "description": "nexHEN | ItsJokerZz",
+      "icon_key": "122ef1b0f712bc868ef85ca3eaef1008d3f35798768c89d4c8a0234d31a29ece"
     }
   ],
-  "last_verified_at": "2027-01-01T18:58:44.884Z",
+  "last_verified_at": "2027-01-01T20:39:59.689Z",
   "icons_url": "project-icons.json"
 }

@@ -210,5 +210,18 @@
     ],
     "releasePolicy": "stable",
     "versionScheme": "numeric"
+  },
+  {
+    "id": "nexhen",
+    "repository": "ItsJokerZz/nexHEN",
+    "author": "ItsJokerZz",
+    "assetNames": [
+      "nexHEN-PS5.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "name": "nexHEN",
+    "category": "Utilities & Tools",
+    "description": "nexHEN | ItsJokerZz"
   }
 ]
