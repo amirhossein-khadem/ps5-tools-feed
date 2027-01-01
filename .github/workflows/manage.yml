@@ -1,4 +1,4 @@
-name: Studio
+name: Payload Hub
 on:
   workflow_dispatch:
     inputs:
@@ -22,6 +22,9 @@ jobs:
           fetch-depth: 0
       - name: Test
         run: node --test
+      - name: Enable thumbnail conversion when requested
+        if: inputs.request != ''
+        run: python3 -c 'from PIL import Image' || python3 -m pip install --only-binary=:all: Pillow
       - name: Apply validated request
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -31,5 +34,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add publishers.json payloads.json project-icons.json health.json
-          git diff --cached --quiet || git commit -m "Studio · catalog management"
+          git diff --cached --quiet || git commit -m "Payload Hub · catalog management"
           git push origin HEAD:main

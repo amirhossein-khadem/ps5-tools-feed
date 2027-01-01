@@ -1,6 +1,6 @@
 {
-  "name": "Orbit Studio • PS5",
-  "short_name": "Orbit Studio",
+  "name": "Payload Hub",
+  "short_name": "Payload Hub",
   "display": "standalone",
   "start_url": "./",
   "scope": "./",
