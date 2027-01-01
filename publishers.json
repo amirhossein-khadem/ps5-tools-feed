@@ -132,5 +132,18 @@
     "category": "Utilities & Tools",
     "author": "FGGstore",
     "description": "Wireless headset audio over Bluetooth."
+  },
+  {
+    "category": "Utilities & Tools",
+    "releasePolicy": "stable",
+    "id": "hush",
+    "description": "Disables continuous gameplay recording. Recent gameplay clips will be unavailable while active.",
+    "author": "disco-trooper",
+    "versionScheme": "numeric",
+    "name": "Hush",
+    "repository": "disco-trooper/hush",
+    "assetNames": [
+      "hush.elf"
+    ]
   }
 ]

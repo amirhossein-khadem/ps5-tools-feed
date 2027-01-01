@@ -141,8 +141,22 @@
       "author": "FGGstore",
       "description": "Wireless headset audio over Bluetooth.",
       "icon_key": "fgg-playpods"
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "filename": "hush.elf",
+      "url": "https://github.com/disco-trooper/hush/releases/download/v1.1.1/hush.elf",
+      "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
+      "version": "v1.1.1",
+      "last_update": "2026-11-03",
+      "category": "Utilities & Tools",
+      "author": "disco-trooper",
+      "source": "https://github.com/disco-trooper/hush/releases",
+      "description": "Disables continuous gameplay recording. Recent gameplay clips will be unavailable while active.",
+      "icon_key": "hush"
     }
   ],
   "last_verified_at": "2027-01-01T18:58:44.884Z",
-  "icons_url": "icons.json?v=avatars1"
+  "icons_url": "icons.json?v=projects2"
 }
