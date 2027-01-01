@@ -28,5 +28,44 @@
     "category": "Utilities & Tools",
     "author": "imanrep",
     "description": "Release metadata from the publisher."
+  },
+  {
+    "id": "orbit-store-beta",
+    "name": "Orbit Store (Beta)",
+    "repository": "saawant12/orbit-store-ps5",
+    "assetNames": [
+      "orbit_store.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "saawant12",
+    "description": "Download manager with resumable transfers and phone controls."
+  },
+  {
+    "id": "hearbridge",
+    "name": "HearBridge",
+    "repository": "X-F1REBALL-X/HearBridge-PS5",
+    "assetNames": [
+      "HearBridge-{version}.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "X-F1REBALL-X",
+    "description": "Stream console audio to a compatible receiver."
+  },
+  {
+    "id": "lpz-framegen",
+    "name": "LPZ Framegen",
+    "repository": "Lilpez/LPZ-Framegen",
+    "assetNames": [
+      "lpz_framegen.elf"
+    ],
+    "releasePolicy": "stable",
+    "versionScheme": "numeric",
+    "category": "Utilities & Tools",
+    "author": "Lilpez",
+    "description": "Frame generation utility for supported titles."
   }
 ]

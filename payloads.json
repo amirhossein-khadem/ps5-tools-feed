@@ -12,7 +12,8 @@
       "category": "Utilities & Tools",
       "author": "MangoScango",
       "source": "https://github.com/MangoScango/ps5-account-tools/releases",
-      "description": "Release metadata from the publisher."
+      "description": "Release metadata from the publisher.",
+      "icon_key": "ps5-account-tools"
     },
     {
       "id": "fc27-squad-updater",
@@ -25,8 +26,53 @@
       "category": "Utilities & Tools",
       "author": "imanrep",
       "source": "https://github.com/imanrep/fc27squadupdater/releases",
-      "description": "Release metadata from the publisher."
+      "description": "Release metadata from the publisher.",
+      "icon_key": "fc27-squad-updater"
+    },
+    {
+      "id": "orbit-store-beta",
+      "name": "Orbit Store (Beta)",
+      "filename": "orbit_store.elf",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
+      "version": "v1.9.7",
+      "last_update": "2026-11-23",
+      "source": "https://github.com/saawant12/orbit-store-ps5/releases",
+      "category": "Utilities & Tools",
+      "author": "saawant12",
+      "description": "Download manager with resumable transfers and phone controls.",
+      "icon_key": "orbit-store-beta",
+      "receiveProtocol": 1
+    },
+    {
+      "id": "hearbridge",
+      "name": "HearBridge",
+      "filename": "HearBridge-1.5.3.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
+      "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
+      "version": "v1.5.3",
+      "last_update": "2026-12-25",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "category": "Utilities & Tools",
+      "author": "X-F1REBALL-X",
+      "description": "Stream console audio to a compatible receiver.",
+      "icon_key": "hearbridge"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
+      "version": "v2.0",
+      "last_update": "2026-12-16",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "category": "Utilities & Tools",
+      "author": "Lilpez",
+      "description": "Frame generation utility for supported titles.",
+      "icon_key": "lpz-framegen"
     }
   ],
-  "last_verified_at": "2027-01-01T09:49:18.846Z"
+  "last_verified_at": "2027-01-01T18:56:47.238Z",
+  "icons_url": "icons.json"
 }
