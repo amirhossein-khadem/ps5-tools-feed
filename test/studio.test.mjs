@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {revision,updateModel} from '../scripts/manage.mjs';
+const initial=()=>[[{id:'one',repository:'a/b'},{id:'two',repository:'a/c'}],{payloads:[{id:'one',version:'1.0'},{id:'two'}]},{}];
+const req=s=>({op:'edit',base:revision(s),id:'one',name:'Test',description:'ok',category:'Tools'});
+test('edits leave publisher source and version intact',()=>{const s=initial();updateModel(s,{...req(s),repository:'unsafe',url:'unsafe'});assert.equal(s[0][0].repository,'a/b');assert.deepEqual(s[1].payloads[0],{id:'one',version:'1.0',name:'Test',description:'ok',category:'Tools'})});
+test('rejects stale requests',()=>{const s=initial(),q=req(s);s[0].pop();assert.throws(()=>updateModel(s,q),/Stale/)});
+test('remove only the selected entry',()=>{const s=initial();updateModel(s,{...req(s),op:'remove'});assert.equal(s[0][0].id,'two');assert.equal(s[1].payloads.length,1)});
+test('duplicate, unsafe and malformed changes rejected',()=>{for(const bad of [{op:'add'},{id:'missing'},{op:'eval'},{name:'<html>'},{description:'a\nb'},{beta:'true'}]){const s=initial();assert.throws(()=>updateModel(s,{...req(s),...bad}))}});
+test('new utility keeps only supported keys',()=>{const s=initial();updateModel(s,{...req(s),op:'add',id:'clock',repo:'a/clock',asset:'clock.elf',manualRelease:{}});assert.equal(s[0].at(-1).manualRelease,undefined);assert.equal(s[0].at(-1).author,'a')});

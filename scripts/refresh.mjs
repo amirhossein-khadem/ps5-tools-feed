@@ -53,3 +53,12 @@ if (checkOnly) {
 } else if (catalog !== previous) {
   await writeCatalog(catalog, original);
 }
+
+if (!checkOnly && process.env.GITHUB_ACTIONS) {
+  const errors = Object.fromEntries(failures.map(x => [x.id,x.reason.message]));
+  const previousHealth = JSON.parse(await readFile('health.json','utf8').catch(()=>'{}'));
+  if (JSON.stringify(previousHealth.errors)!==JSON.stringify(errors) || catalog!==previous) {
+    const {writeFile}=await import('node:fs/promises');
+    await writeFile('health.json',JSON.stringify({at:new Date().toISOString(),errors},null,2)+'\n');
+  }
+}
