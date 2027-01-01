@@ -55,7 +55,7 @@ async function artwork(p,choice){
    const b=Buffer.concat(chunks);
    if(!['89504e47','ffd8ff'].some(h=>b.toString('hex',0,4).startsWith(h)))continue;
    if(b.length<=9000&&b.toString('hex',0,3)==='ffd8ff')return b;
-   return execFileSync('python3',['-c','import sys,io;from PIL import Image; im=Image.open(io.BytesIO(sys.stdin.buffer.read()));assert max(im.size)<=4096; im.thumbnail((88,88));im.convert("RGB").save(sys.stdout.buffer,"JPEG",quality=73)'],{input:b,timeout:6000,maxBuffer:9000});
+   return execFileSync('/usr/bin/python3',['-c','import sys,io;from PIL import Image; im=Image.open(io.BytesIO(sys.stdin.buffer.read()));assert max(im.size)<=4096; im.thumbnail((88,88));im.convert("RGB").save(sys.stdout.buffer,"JPEG",quality=73)'],{input:b,timeout:6000,maxBuffer:9000});
   }catch{}
  }
  throw Error('Could not obtain a small icon. Choose a local image.');
@@ -103,3 +103,4 @@ async function manage(){
  console.log('Completed',q.op,results.length);
 }
 if(process.argv[1]?.endsWith('manage.mjs'))await manage();
+

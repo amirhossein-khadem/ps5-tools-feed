@@ -24,7 +24,8 @@ jobs:
         run: node --test
       - name: Enable thumbnail conversion when requested
         if: inputs.request != ''
-        run: python3 -c 'from PIL import Image' || python3 -m pip install --only-binary=:all: Pillow
+        run: |
+          /usr/bin/python3 -c 'from PIL import Image' || sudo apt-get install -y --no-install-recommends python3-pil
       - name: Apply validated request
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -36,3 +37,4 @@ jobs:
           git add publishers.json payloads.json project-icons.json health.json
           git diff --cached --quiet || git commit -m "Payload Hub · catalog management"
           git push origin HEAD:main
+
