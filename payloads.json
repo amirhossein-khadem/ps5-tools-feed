@@ -117,11 +117,11 @@
     {
       "id": "cooling-center",
       "name": "PS5 Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
-      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
-      "version": "v2.17.8",
-      "last_update": "2026-12-31",
+      "filename": "PS5_Cooling_System_Center_v2.17.9.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/PS5_Cooling_System_Center_v2.17.9.elf",
+      "checksum": "4b8e9107ea5f31cd59acce2390c44c02bcb39671a17981110b8b1980f561af71",
+      "version": "v2.17.9",
+      "last_update": "2027-01-02",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases",
       "category": "Utilities & Tools",
       "author": "strongt1me",
@@ -230,10 +230,10 @@
       "id": "nexhen",
       "name": "nexHEN",
       "filename": "nexHEN-PS5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-      "version": "v1.50",
-      "last_update": "2026-12-25",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
+      "version": "v2.00",
+      "last_update": "2027-01-02",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
       "category": "Utilities & Tools",
       "author": "ItsJokerZz",
@@ -241,6 +241,6 @@
       "icon_key": "122ef1b0f712bc868ef85ca3eaef1008d3f35798768c89d4c8a0234d31a29ece"
     }
   ],
-  "last_verified_at": "2027-01-01T20:39:59.689Z",
+  "last_verified_at": "2027-01-02T06:25:55.028Z",
   "icons_url": "project-icons.json"
 }
